@@ -1,0 +1,18 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "PHP Built-in Server",
+      "type": "php",
+      "request": "launch",
+      "runtimeExecutable": "C:\\xampp\\php\\php.exe",
+      "runtimeArgs": [
+        "-S", "localhost:8000",
+        "-t", "C:\\Users\\wynan\\Downloads\\webquanlykhachsan\\ASM_PHP1",
+        "C:\\Users\\wynan\\Downloads\\webquanlykhachsan\\ASM_PHP1\\index.php"
+      ],
+      "cwd": "C:\\Users\\wynan\\Downloads\\webquanlykhachsan\\ASM_PHP1",
+      "port": 0
+    }
+  ]
+}
